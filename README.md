@@ -1,9 +1,9 @@
 <h1 align="center">👋 Hi, I'm Muhammad Irsyad</h1>
-<h3 align="center">Full-Stack .NET Developer | React.js • Next.js • TypeScript • Node.js • Python</h3>
-<p align="center">🌍 Open to Remote and International Job Opportunities</p>
-
+<h3 align="center">
+Full-Stack .NET Developer | React.js • Next.js • TypeScript • Node.js • Python
+</h3>
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Full-Stack+.NET+Developer;React.js+%7C+Next.js+%7C+TypeScript;Node.js+%7C+Python+Enthusiast;Clean+Architecture+Advocate;Open+to+Remote+Roles" />
+🌍 Open to Remote and International Job Opportunities
 </p>
 
 ---
@@ -12,24 +12,27 @@
 
 I'm a **Full-Stack Developer with 3+ years of professional experience** building scalable, production-ready web applications using **.NET (C#, ASP.NET Core MVC)**, **React.js**, **Next.js**, **Node.js**, and **Python**.
 
-🧠 Strong believer in **Clean Architecture**, maintainable code, and optimized SQL queries  
-💼 Former banker with 5+ years of experience — highly effective at translating **business needs into technical solutions**  
-🌏 Currently working with **remote & international teams**, open to **global full-time opportunities**
+I strongly value **Clean Architecture**, maintainable code, and optimized SQL queries, and I enjoy working at the intersection of **business needs and technical solutions**.
+
+Former banker with 5+ years of experience, bringing strong analytical thinking, stakeholder communication, and real-world problem-solving into software engineering.
+
+Currently collaborating with **remote and international teams** and open to **global full-time opportunities**.
 
 ---
 
 ## 🛠 Tech Stack
 
 ### Backend
-- **.NET 8 / .NET Core**, C#, ASP.NET Core MVC  
-- **Node.js**, RESTful APIs  
-- **Python** (data processing, scripting, backend services)  
+- .NET 8 / .NET Core, C#, ASP.NET Core MVC  
+- Node.js  
+- Python (data processing, scripting, backend services)  
 - Entity Framework Core  
+- RESTful APIs, Microservices  
 - SQL Server, PostgreSQL  
-- JSON, XML, Microservices Architecture  
+- JSON, XML  
 
 ### Frontend
-- **React.js**, **Next.js (App Router)**  
+- React.js, Next.js (App Router)  
 - TypeScript, JavaScript  
 - Tailwind CSS, Bootstrap  
 - HTML5, CSS3, jQuery  
@@ -53,59 +56,48 @@ I'm a **Full-Stack Developer with 3+ years of professional experience** building
 
 ## 🌟 Featured Projects
 
-### 🧩 [Zoom Connect](https://github.com/MuhammadIrsyad95/zoom-connect)
-.NET MVC application integrating **Zoom API** to manage license booking, monitoring, and usage analytics for internal teams.
+### Zoom Connect
+.NET MVC application integrating **Zoom API** to manage license booking, monitoring, and usage analytics for internal teams.  
+🔗 https://github.com/MuhammadIrsyad95/zoom-connect
 
 ---
 
-### 📊 [Sales Data Warehouse (SDWH Web)](https://github.com/MuhammadIrsyad95/sales-data-warehouse)
-Enterprise web application for **sales target management**, data correction, and performance visualization using **.NET MVC** and **SQL Server**.
+### Sales Data Warehouse (SDWH Web)
+Enterprise web application for **sales target management**, data correction, and performance visualization using **.NET MVC** and **SQL Server**.  
+🔗 https://github.com/MuhammadIrsyad95/sales-data-warehouse
 
 ---
 
-### 🏢 [One Point Booking](https://github.com/MuhammadIrsyad95/one-point-booking)
-Room booking system built with **ASP.NET Core MVC**, featuring role-based access control, scheduling, and modular service layers following **Clean Architecture**.
+### One Point Booking
+Room booking system built with **ASP.NET Core MVC**, featuring role-based access control, scheduling, and modular service layers following **Clean Architecture**.  
+🔗 https://github.com/MuhammadIrsyad95/one-point-booking
 
 ---
 
-### 🌍 [Travel Landing Page](https://github.com/MuhammadIrsyad95/travel-landing-page)
-Modern, SEO-optimized landing page built with **Next.js** and **Tailwind CSS**, focusing on performance and accessibility.
+### Travel Landing Page
+Modern, SEO-optimized landing page built with **Next.js** and **Tailwind CSS**, focusing on performance and accessibility.  
+🔗 https://github.com/MuhammadIrsyad95/travel-landing-page
 
 ---
 
-### 🚀 [Sport Festival Web App](https://github.com/MuhammadIrsyad95/sport-festival)
+### Sport Festival Web App
 Internal web platform for managing company-wide sports competitions.
 
 **User Features**
 - Browse schedules (ongoing & upcoming)  
 - Live scores, medal standings, brackets  
-- Fully responsive single platform  
 
 **Admin Capabilities**
 - Full CRUD for teams, sports, matches, and results  
-- Upload logos, brackets, and medal assets  
 - Manage match progress and medal updates  
 
 **Tech Stack**
-- Next.js (App Router) + TypeScript  
+- Next.js (App Router), TypeScript  
 - Supabase (Auth, PostgreSQL, Storage)  
-- GitHub Actions + Vercel CI/CD  
-- ✅ Lighthouse: 100/100 (Performance, Accessibility, SEO, Best Practices)
+- GitHub Actions, Vercel CI/CD  
+- Lighthouse optimized (100/100)
 
-🔗 **Live App:** https://lnkd.in/gjS5zw7S  
-🔧 **Repository:** https://lnkd.in/gqTEk5Pi  
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MuhammadIrsyad95&show_icons=true&theme=radical" />
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MuhammadIrsyad95&theme=radical" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadIrsyad95&layout=compact&theme=radical" />
-</p>
+🔗 Repository: https://github.com/MuhammadIrsyad95/sport-festival
 
 ---
 
@@ -113,15 +105,9 @@ Internal web platform for managing company-wide sports competitions.
 
 I'm actively open to **remote, hybrid, and relocation-ready roles**, especially in **backend-heavy or full-stack environments**.
 
-- 📧 Email: **irsyadmuhammad339@gmail.com**  
+- 📧 Email: irsyadmuhammad339@gmail.com  
 - 💼 LinkedIn: https://linkedin.com/in/muhammad-irsyad-204821173  
 - 💻 Portfolio: https://muhammadirsyad95.github.io/my-new-portfolio/  
 - 🧑‍💻 GitHub: https://github.com/MuhammadIrsyad95  
 
 ---
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MuhammadIrsyad95&theme=darkhub" />
-</p>
