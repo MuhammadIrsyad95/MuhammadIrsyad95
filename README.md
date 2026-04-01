@@ -1,113 +1,136 @@
-<h1 align="center">👋 Hi, I'm Muhammad Irsyad</h1>
-<h3 align="center">
-Full-Stack .NET Developer | React.js • Next.js • TypeScript • Node.js • Python
-</h3>
-<p align="center">
-🌍 Open to Remote and International Job Opportunities
-</p>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=200&section=header&text=Muhammad%20Irsyad&fontSize=60&fontColor=ffffff&animation=fadeIn" width="100%"/>
+
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Backend-Focused+Fullstack+Engineer;.+NET+%7C+SQL+Server+%7C+Clean+Architecture;Enterprise+Systems+%26+Data-Heavy+Applications;Open+for+International+Opportunities" />
+</div>
+
+<div align="center">
+
+<a href="https://muhammadirsyad95.github.io/my-new-portfolio/" target="_blank">
+  <img src="https://img.shields.io/badge/🌐%20Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="https://linkedin.com/in/muhammad-irsyad-204821173" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:irsyadmuhammad339@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
+
+<br/>
+
+## 🧠 About Me
+
+I am a **Backend-Focused Fullstack Engineer** with strong expertise in the **.NET ecosystem and SQL-based systems**, experienced in building **scalable, enterprise-grade applications**.
+
+* 💼 Fullstack Engineer @ **PT Kalventis Sinergi Farma**
+* 🌏 Part-time Engineer @ **Data Prime (Malaysia)**
+* 🎓 Currently pursuing a **Master’s in Computer Science (2026)** to deepen expertise in system design & engineering
+* 🏦 Former Banker (5+ years) with strong analytical and business background
+
+I specialize in:
+
+* Designing **scalable backend systems**
+* Implementing **Clean Architecture & modular design**
+* Optimizing **SQL queries & data-intensive workflows**
+* Bridging **business requirements with technical solutions**
 
 ---
 
-## 🎯 About Me
+## ⚙️ Core Expertise
 
-I'm a **Full-Stack Developer with 3+ years of professional experience** building scalable, production-ready web applications using **.NET (C#, ASP.NET Core MVC)**, **React.js**, **Next.js**, **Node.js**, and **Python**.
-
-I strongly value **Clean Architecture**, maintainable code, and optimized SQL queries, and I enjoy working at the intersection of **business needs and technical solutions**.
-
-Former banker with 5+ years of experience, bringing strong analytical thinking, stakeholder communication, and real-world problem-solving into software engineering.
-
-Currently collaborating with **remote and international teams** and open to **global full-time opportunities**.
+* 🧩 Backend Engineering (.NET Core, C#)
+* 🏗 System Design & Clean Architecture
+* 🗄 SQL Server Optimization & Data Processing
+* 🔌 API Design & Integration
+* 📊 Data-heavy Systems (Reporting, Data Warehouse)
 
 ---
 
 ## 🛠 Tech Stack
 
-### Backend
-- .NET 8 / .NET Core, C#, ASP.NET Core MVC  
-- Node.js  
-- Python (data processing, scripting, backend services)  
-- Entity Framework Core  
-- RESTful APIs, Microservices  
-- SQL Server, PostgreSQL  
-- JSON, XML  
+<div align="center">
 
-### Frontend
-- React.js, Next.js (App Router)  
-- TypeScript, JavaScript  
-- Tailwind CSS, Bootstrap  
-- HTML5, CSS3, jQuery  
-- Responsive Design, SEO Optimization  
+|                                                  Backend                                                  |                                                   Frontend                                                   |                                                       Database                                                       |                                                   DevOps & Tools                                                  |
+| :-------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------: |
+|         ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat\&logo=dotnet\&logoColor=white)        |         ![React](https://img.shields.io/badge/React-20232A?style=flat\&logo=react\&logoColor=61DAFB)         | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat\&logo=microsoftsqlserver\&logoColor=white) |               ![Git](https://img.shields.io/badge/GIT-E44C30?style=flat\&logo=git\&logoColor=white)               |
+|         ![C#](https://img.shields.io/badge/C%23-239120?style=flat\&logo=c-sharp\&logoColor=white)         |      ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat\&logo=nextdotjs\&logoColor=white)     |      ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat\&logo=postgresql\&logoColor=white)      | ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat\&logo=azuredevops\&logoColor=white) |
+| ![EF Core](https://img.shields.io/badge/Entity%20Framework-68217A?style=flat\&logo=.net\&logoColor=white) | ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat\&logo=tailwind-css\&logoColor=white) |                                                                                                                      |           ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat\&logo=docker\&logoColor=white)          |
 
-### DevOps & Tools
-- Git, GitHub, Azure DevOps  
-- CI/CD Pipelines  
-- Vercel  
-- Postman  
-- YAML  
-
-### Practices
-- Clean Architecture  
-- Agile / Scrum  
-- CI/CD Automation  
-- Performance Optimization  
-- Lighthouse Optimization  
+</div>
 
 ---
 
-## 🌟 Featured Projects
+## 🚀 Highlight Projects
 
-### Zoom Connect
-.NET MVC application integrating **Zoom API** to manage license booking, monitoring, and usage analytics for internal teams.  
-🔗 https://github.com/MuhammadIrsyad95/zoom-connect
+### 🔹 Sales Data Warehouse (SDWH)
 
----
+Enterprise system for managing sales targets, corrections, and reporting.
 
-### Sales Data Warehouse (SDWH Web)
-Enterprise web application for **sales target management**, data correction, and performance visualization using **.NET MVC** and **SQL Server**.  
+* Designed for **high-volume data processing**
+* Optimized complex SQL queries for performance
+* Built using **.NET MVC + SQL Server**
+
 🔗 https://github.com/MuhammadIrsyad95/sales-data-warehouse
 
 ---
 
-### One Point Booking
-Room booking system built with **ASP.NET Core MVC**, featuring role-based access control, scheduling, and modular service layers following **Clean Architecture**.  
+### 🔹 One Point Booking System
+
+Scalable room booking system with modular architecture.
+
+* Implemented **Clean Architecture**
+* Role-based access control
+* Service-layer separation for maintainability
+
 🔗 https://github.com/MuhammadIrsyad95/one-point-booking
 
 ---
 
-### Travel Landing Page
-Modern, SEO-optimized landing page built with **Next.js** and **Tailwind CSS**, focusing on performance and accessibility.  
-🔗 https://github.com/MuhammadIrsyad95/travel-landing-page
+### 🔹 Zoom License Management System
+
+Internal system for managing Zoom license allocation and usage analytics.
+
+* Integrated external APIs (Zoom)
+* Real-time usage tracking
+* Improved operational efficiency
+
+🔗 https://github.com/MuhammadIrsyad95/zoom-connect
 
 ---
 
-### Sport Festival Web App
-Internal web platform for managing company-wide sports competitions.
+### 🔹 Sport Festival Platform
 
-**User Features**
-- Browse schedules (ongoing & upcoming)  
-- Live scores, medal standings, brackets  
+Internal platform for managing competitions with real-time updates.
 
-**Admin Capabilities**
-- Full CRUD for teams, sports, matches, and results  
-- Manage match progress and medal updates  
+* Next.js App Router + Supabase
+* Live score system & leaderboard
+* CI/CD with GitHub Actions & Vercel
 
-**Tech Stack**
-- Next.js (App Router), TypeScript  
-- Supabase (Auth, PostgreSQL, Storage)  
-- GitHub Actions, Vercel CI/CD  
-- Lighthouse optimized (100/100)
-
-🔗 Repository: https://github.com/MuhammadIrsyad95/sport-festival
+🔗 https://github.com/MuhammadIrsyad95/sport-festival
 
 ---
 
-## 📬 Let’s Connect
+## 📊 GitHub Stats
 
-I'm actively open to **remote, hybrid, and relocation-ready roles**, especially in **backend-heavy or full-stack environments**.
+<div align="center">
 
-- 📧 Email: irsyadmuhammad339@gmail.com  
-- 💼 LinkedIn: https://linkedin.com/in/muhammad-irsyad-204821173  
-- 💻 Portfolio: https://muhammadirsyad95.github.io/my-new-portfolio/  
-- 🧑‍💻 GitHub: https://github.com/MuhammadIrsyad95  
+![stats](https://github-readme-stats.vercel.app/api?username=MuhammadIrsyad95\&show_icons=true\&theme=tokyonight)
+![top-langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadIrsyad95\&layout=compact\&theme=tokyonight)
+
+</div>
 
 ---
+
+## 🤝 Let’s Connect
+
+* 📧 Email: [irsyadmuhammad339@gmail.com](mailto:irsyadmuhammad339@gmail.com)
+* 💼 LinkedIn: https://linkedin.com/in/muhammad-irsyad-204821173
+* 🌐 Portfolio: https://muhammadirsyad95.github.io/my-new-portfolio/
+
+---
+
+<div align="center">
+  <b>Focused on building scalable systems, not just features.</b>
+</div>
