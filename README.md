@@ -1,7 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=200&section=header&text=Muhammad%20Irsyad&fontSize=60&fontColor=ffffff&animation=fadeIn" width="100%"/>
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Backend-Focused+Fullstack+Engineer;.+NET+%7C+SQL+Server+%7C+Clean+Architecture;Enterprise+Systems+%26+Data-Heavy+Applications;Open+for+International+Opportunities" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=180&section=header&text=Hi%2C%20I%20am%20Muhammad%20Irsyad&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%"/>
+
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=20&duration=3000&pause=800&color=00C2FF&center=true&vCenter=true&width=700&lines=Fullstack+Engineer;Building+Scalable+Web+%26+Data+Applications;.NET+%7C+React+%7C+SQL+Server;Open+for+International+Opportunities" />
+
 </div>
 
 <div align="center">
