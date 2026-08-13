@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=180&section=header&text=MUHAMMAD%20IRSYAD&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=45" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=140&section=header&text=MUHAMMAD%20IRSYAD&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=42" width="100%"/>
 
 <br/>
 
