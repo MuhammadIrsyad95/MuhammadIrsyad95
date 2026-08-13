@@ -1,15 +1,15 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=180&section=header&text=Hi%2C%20I%20am%20Muhammad%20Irsyad&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%"/>
+# Muhammad Irsyad
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=20&duration=3000&pause=800&color=00C2FF&center=true&vCenter=true&width=700&lines=Fullstack+Engineer;Building+Scalable+Web+%26+Data+Applications;.NET+%7C+React+%7C+SQL+Server;Open+for+International+Opportunities" />
+### Full Stack Engineer | .NET | React | SQL | Data Applications
 
-</div>
+Building reliable web applications, backend services, APIs, and data-driven systems with a strong focus on maintainability, performance, and business impact.
 
-<div align="center">
+<br/>
 
 <a href="https://muhammadirsyad95.github.io/my-new-portfolio/" target="_blank">
-  <img src="https://img.shields.io/badge/🌐%20Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 <a href="https://linkedin.com/in/muhammad-irsyad-204821173" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -17,122 +17,268 @@
 <a href="mailto:irsyadmuhammad339@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-
-</div>
-
-<br/>
-
-## 🧠 About Me
-
-I am a **Backend-Focused Fullstack Engineer** with strong expertise in the **.NET ecosystem and SQL-based systems**, experienced in building **scalable, enterprise-grade applications**.
-
-* 💼 Fullstack Engineer @ **PT Kalventis Sinergi Farma**
-* 🌏 Part-time Engineer @ **Data Prime (Malaysia)**
-* 🎓 Currently pursuing a **Master’s in Computer Science (2026)** to deepen expertise in system design & engineering
-* 🏦 Former Banker (5+ years) with strong analytical and business background
-
-I specialize in:
-
-* Designing **scalable backend systems**
-* Implementing **Clean Architecture & modular design**
-* Optimizing **SQL queries & data-intensive workflows**
-* Bridging **business requirements with technical solutions**
-
----
-
-## ⚙️ Core Expertise
-
-* 🧩 Backend Engineering (.NET Core, C#)
-* 🏗 System Design & Clean Architecture
-* 🗄 SQL Server Optimization & Data Processing
-* 🔌 API Design & Integration
-* 📊 Data-heavy Systems (Reporting, Data Warehouse)
-
----
-
-## 🛠 Tech Stack
-
-<div align="center">
-
-|                                                  Backend                                                  |                                                   Frontend                                                   |                                                       Database                                                       |                                                   DevOps & Tools                                                  |
-| :-------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------: |
-|         ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat\&logo=dotnet\&logoColor=white)        |         ![React](https://img.shields.io/badge/React-20232A?style=flat\&logo=react\&logoColor=61DAFB)         | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat\&logo=microsoftsqlserver\&logoColor=white) |               ![Git](https://img.shields.io/badge/GIT-E44C30?style=flat\&logo=git\&logoColor=white)               |
-|         ![C#](https://img.shields.io/badge/C%23-239120?style=flat\&logo=c-sharp\&logoColor=white)         |      ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat\&logo=nextdotjs\&logoColor=white)     |      ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat\&logo=postgresql\&logoColor=white)      | ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat\&logo=azuredevops\&logoColor=white) |
-| ![EF Core](https://img.shields.io/badge/Entity%20Framework-68217A?style=flat\&logo=.net\&logoColor=white) | ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat\&logo=tailwind-css\&logoColor=white) |                                                                                                                      |           ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat\&logo=docker\&logoColor=white)          |
+<a href="https://github.com/MuhammadIrsyad95" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </div>
 
 ---
 
-## 🚀 Highlight Projects
+## About
 
-### 🔹 Sales Data Warehouse (SDWH)
+I am a **Full Stack Engineer** specializing in the **.NET ecosystem, React, SQL, and data-driven applications**.
 
-Enterprise system for managing sales targets, corrections, and reporting.
+My experience spans backend development, frontend engineering, API integration, database design, application architecture, and deployment workflows. I enjoy turning business requirements into practical software solutions that are maintainable, scalable, and easy to evolve.
 
-* Designed for **high-volume data processing**
-* Optimized complex SQL queries for performance
-* Built using **.NET MVC + SQL Server**
+I also bring a **strong business and analytical background from more than five years in the banking industry**, which helps me understand not only how to build software, but also why a system needs to work the way it does.
 
-🔗 https://github.com/MuhammadIrsyad95/sales-data-warehouse
+### Professional Experience
 
----
+* **Full Stack Engineer — PT Kalventis Sinergi Farma**
 
-### 🔹 One Point Booking System
+  * Developing and maintaining business applications using .NET, C#, SQL Server, and modern web technologies.
+  * Working with MVC applications, REST APIs, Clean Architecture, database optimization, and application integration.
+  * Supporting application deployment and development workflows.
 
-Scalable room booking system with modular architecture.
+* **Software Engineer — Data Prime Sdn. Bhd. (Malaysia)**
 
-* Implemented **Clean Architecture**
-* Role-based access control
-* Service-layer separation for maintainability
+  * Contributing remotely to data-intensive web applications and GIS-based platforms.
+  * Working across React, Next.js, TypeScript, .NET, PostgreSQL, APIs, and geospatial data workflows.
+  * Developing features for data visualization, mapping, layer-based GIS interfaces, and data processing.
 
-🔗 https://github.com/MuhammadIrsyad95/one-point-booking
+* **Application Support Engineer — PT NawaData Solution**
 
----
+  * Supporting business-critical applications, troubleshooting production issues, and working with application and database systems.
 
-### 🔹 Zoom License Management System
+* **Former Banking Professional — 5+ Years**
 
-Internal system for managing Zoom license allocation and usage analytics.
+  * Experience in banking operations and business processes.
+  * Strong understanding of financial workflows, data, controls, and business requirements.
 
-* Integrated external APIs (Zoom)
-* Real-time usage tracking
-* Improved operational efficiency
+### Education
 
-🔗 https://github.com/MuhammadIrsyad95/zoom-connect
+**Master of Computer Science**
+Universitas Esa Unggul
 
----
-
-### 🔹 Sport Festival Platform
-
-Internal platform for managing competitions with real-time updates.
-
-* Next.js App Router + Supabase
-* Live score system & leaderboard
-* CI/CD with GitHub Actions & Vercel
-
-🔗 https://github.com/MuhammadIrsyad95/sport-festival
+**Bachelor of Soil Science**
+Universitas Andalas
 
 ---
 
-## 📊 GitHub Stats
+## Engineering Focus
+
+My main areas of interest and experience include:
+
+* **Full Stack Web Development**
+* **Backend Engineering**
+* **REST API Development**
+* **Clean Architecture & Modular Design**
+* **SQL & Database Optimization**
+* **Data Processing & Data-Driven Applications**
+* **GIS & Geospatial Applications**
+* **System Integration**
+* **Application Performance**
+* **Cloud & CI/CD**
+
+---
+
+## Tech Stack
+
+### Backend
+
+<p>
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/ASP.NET%20MVC-512BD4?style=flat&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Entity%20Framework%20Core-68217A?style=flat&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST%20API-02569B?style=flat&logo=fastapi&logoColor=white" />
+</p>
+
+### Frontend
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" />
+</p>
+
+### Databases & Data
+
+<p>
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+</p>
+
+### Cloud, DevOps & Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat&logo=azuredevops&logoColor=white" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" />
+</p>
+
+---
+
+## Selected Professional Projects
+
+### Sales Data Warehouse
+
+**.NET MVC · C# · SQL Server · Data Processing**
+
+A data-intensive business application focused on sales targets, corrections, reporting, and operational data management.
+
+**Key contributions:**
+
+* Developed business features using .NET MVC and C#.
+* Designed and optimized SQL queries for data-heavy workflows.
+* Worked with reporting and structured business data.
+* Improved maintainability through modular application design.
+
+[View Repository](https://github.com/MuhammadIrsyad95/sales-data-warehouse)
+
+---
+
+### Data & GIS Platform
+
+**React · Next.js · TypeScript · .NET · PostgreSQL · Mapbox**
+
+A data-driven GIS platform for visualizing and interacting with spatial datasets through a unified web workspace.
+
+**Key contributions:**
+
+* Developed React and Next.js interfaces for GIS workflows.
+* Integrated frontend applications with backend APIs.
+* Worked with GeoJSON and spatial datasets.
+* Implemented map layers, filters, legends, and interactive data visualization.
+* Worked with PostgreSQL and data-processing workflows.
+* Contributed to the architecture of a unified GIS workspace.
+
+---
+
+### One Point Booking System
+
+**.NET · C# · Clean Architecture · SQL Server**
+
+A modular booking platform designed to manage room reservations and related business workflows.
+
+**Key contributions:**
+
+* Applied Clean Architecture principles.
+* Implemented role-based access control.
+* Separated business logic from infrastructure concerns.
+* Designed service-layer components for maintainability.
+* Worked with relational database operations and APIs.
+
+[View Repository](https://github.com/MuhammadIrsyad95/one-point-booking)
+
+---
+
+### Zoom License Management System
+
+**.NET · REST API · External API Integration · SQL**
+
+An internal application for managing Zoom licenses, allocation, and usage.
+
+**Key contributions:**
+
+* Integrated external Zoom APIs.
+* Developed license allocation workflows.
+* Implemented usage tracking.
+* Built internal tools to improve operational visibility.
+
+[View Repository](https://github.com/MuhammadIrsyad95/zoom-connect)
+
+---
+
+### Sport Festival Platform
+
+**Next.js · TypeScript · Supabase · Vercel**
+
+A web platform for managing sports competitions, live scores, standings, and leaderboards.
+
+**Key contributions:**
+
+* Built the application using Next.js App Router.
+* Implemented real-time score and leaderboard functionality.
+* Designed responsive interfaces using modern frontend technologies.
+* Configured CI/CD with GitHub Actions and Vercel.
+
+[View Repository](https://github.com/MuhammadIrsyad95/sport-festival)
+
+---
+
+## Development Philosophy
+
+I focus on building software that is:
+
+**Maintainable**
+Clear architecture and separation of responsibilities.
+
+**Reliable**
+Designed with predictable behavior, validation, and error handling.
+
+**Performant**
+Efficient database queries, APIs, and data-processing workflows.
+
+**Practical**
+Technology choices are driven by business requirements rather than trends.
+
+**Scalable**
+Systems are structured so new features and integrations can be added without unnecessary complexity.
+
+---
+
+## GitHub Activity
 
 <div align="center">
 
-![stats](https://github-readme-stats.vercel.app/api?username=MuhammadIrsyad95\&show_icons=true\&theme=tokyonight)
-![top-langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadIrsyad95\&layout=compact\&theme=tokyonight)
+<img src="https://github-readme-stats.vercel.app/api?username=MuhammadIrsyad95&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadIrsyad95&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
 
 </div>
 
 ---
 
-## 🤝 Let’s Connect
+## Currently
 
-* 📧 Email: [irsyadmuhammad339@gmail.com](mailto:irsyadmuhammad339@gmail.com)
-* 💼 LinkedIn: https://linkedin.com/in/muhammad-irsyad-204821173
-* 🌐 Portfolio: https://muhammadirsyad95.github.io/my-new-portfolio/
+* Building and maintaining **full stack business applications**
+* Working with **.NET, React, SQL, APIs, and data platforms**
+* Exploring **system architecture, AI, data engineering, and GIS**
+* Interested in **international engineering opportunities**
+* Continuously improving software architecture and engineering practices
 
 ---
 
+## Let's Connect
+
+If you are working on **.NET, full stack, data, GIS, SaaS, or enterprise software**, feel free to connect.
+
 <div align="center">
-  <b>Focused on building scalable systems, not just features.</b>
+
+<a href="https://muhammadirsyad95.github.io/my-new-portfolio/">
+  <img src="https://img.shields.io/badge/View%20My%20Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+<a href="https://linkedin.com/in/muhammad-irsyad-204821173">
+  <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:irsyadmuhammad339@gmail.com">
+  <img src="https://img.shields.io/badge/Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<b>Full Stack Engineer focused on building reliable software and solving real business problems.</b>
+
 </div>
