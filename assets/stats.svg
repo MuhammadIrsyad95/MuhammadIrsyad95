@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Since 2024 in software engineering; .NET and C# primary stack; full stack; Master of Computer Science in progress" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#D9EADF"/><stop offset=".55" stop-color="#E9F3EC"/><stop offset="1" stop-color="#D3E5D9"/>
+  </linearGradient>
+  <radialGradient id="glow1" cx=".3" cy=".25" r=".6"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".85"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glow2" cx=".85" cy=".9" r=".5"><stop offset="0" stop-color="#B7D6C2" stop-opacity=".8"/><stop offset="1" stop-color="#B7D6C2" stop-opacity="0"/></radialGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFFFFF" stop-opacity=".82"/><stop offset="1" stop-color="#F4FAF5" stop-opacity=".62"/>
+  </linearGradient>
+  <linearGradient id="btn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F7A5A"/><stop offset="1" stop-color="#1E5D43"/></linearGradient>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+    <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#2F5A43" flood-opacity=".12"/>
+  </filter>
+  <filter id="soft" x="-20%" y="-30%" width="140%" height="170%">
+    <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#2F5A43" flood-opacity=".14"/>
+  </filter>
+</defs>
+<rect width="1200" height="150" rx="28" fill="url(#bg)"/><rect width="1200" height="150" rx="28" fill="url(#glow1)"/><rect width="1200" height="150" rx="28" fill="url(#glow2)"/>
+<rect x="20.0" y="22" width="278.0" height="106" rx="22" fill="url(#glass)" stroke="#FFFFFF" stroke-opacity=".95" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="44" y="62" font-size="15" fill="#5B6B61">Software Engineering</text>
+<text x="44" y="102" font-size="28" font-weight="700" fill="#1C2620">Since 2024</text>
+<rect x="314.0" y="22" width="278.0" height="106" rx="22" fill="url(#glass)" stroke="#FFFFFF" stroke-opacity=".95" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="338" y="62" font-size="15" fill="#5B6B61">Primary Stack</text>
+<text x="338" y="102" font-size="28" font-weight="700" fill="#1C2620">.NET · C#</text>
+<rect x="608.0" y="22" width="278.0" height="106" rx="22" fill="url(#glass)" stroke="#FFFFFF" stroke-opacity=".95" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="632" y="62" font-size="15" fill="#5B6B61">Scope</text>
+<text x="632" y="102" font-size="28" font-weight="700" fill="#1C2620">Full Stack</text>
+<rect x="902.0" y="22" width="278.0" height="106" rx="22" fill="url(#glass)" stroke="#FFFFFF" stroke-opacity=".95" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="926" y="62" font-size="15" fill="#5B6B61">Master of Computer Science</text>
+<text x="926" y="102" font-size="28" font-weight="700" fill="#1C2620">In Progress</text>
+</svg>

@@ -1,44 +1,33 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:064E3B,55:059669,100:84A98C&height=110&section=header&text=Muhammad%20Irsyad&fontSize=34&fontColor=ffffff&fontAlignY=50" width="100%" alt="Muhammad Irsyad"/>
+<a href="https://muhammadirsyad95.github.io/my-new-portfolio/"><img src="assets/hero.svg" width="100%" alt="Muhammad Irsyad — Full Stack Engineer, .NET Specialist. South Jakarta, Indonesia."/></a>
 
-### Full Stack Engineer at The Audit Board of Indonesia (BPK RI)
-
-**.NET / C# · ASP.NET Core · React · Next.js · SQL Server**
-
-<sub>South Jakarta, Jakarta, Indonesia</sub>
-
-<br/>
-
-<a href="https://muhammadirsyad95.github.io/my-new-portfolio/"><img src="https://img.shields.io/badge/Portfolio-059669?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-<a href="https://linkedin.com/in/muhammad-irsyad-204821173"><img src="https://img.shields.io/badge/LinkedIn-064E3B?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:irsyadmuhammad339@gmail.com"><img src="https://img.shields.io/badge/Email-52796F?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/MuhammadIrsyad95"><img src="https://img.shields.io/badge/GitHub-84A98C?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="mailto:irsyadmuhammad339@gmail.com"><img src="assets/btn-contact.svg" height="56" alt="Get in touch"/></a>
+<a href="#experience"><img src="assets/btn-experience.svg" height="56" alt="View experience"/></a>
+<a href="https://muhammadirsyad95.github.io/my-new-portfolio/"><img src="assets/btn-portfolio.svg" height="56" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/muhammad-irsyad-204821173"><img src="assets/btn-linkedin.svg" height="56" alt="LinkedIn"/></a>
+<a href="https://github.com/MuhammadIrsyad95"><img src="assets/btn-github.svg" height="56" alt="GitHub"/></a>
 
 </div>
 
 <br/>
 
-## About
+<a name="about"></a>
+<img src="assets/section-about.svg" width="100%" alt="About Me"/>
 
-I am a **Full Stack Engineer specializing in the .NET ecosystem**, currently building and maintaining enterprise web applications at **The Audit Board of Indonesia (BPK RI)**. I work across C# / ASP.NET backends, React and Next.js frontends, and SQL Server or PostgreSQL databases, with additional experience in data automation and GIS / spatial-data platforms.
+I build and maintain enterprise web applications, backend services, and data-driven systems, from relational database design to the user interface. My main stack is **.NET, C#, ASP.NET Core, React, Next.js, and SQL Server**, with additional experience in Python automation and GIS / spatial-data platforms.
 
-Before moving into software engineering, I spent nearly five years in Islamic banking (2019–2023). That background helps me translate business processes, financial workflows, and operational requirements into maintainable software.
+Before software engineering, I spent nearly five years in banking (2019–2023). That background helps me turn business processes, financial workflows, and operational requirements into maintainable software.
 
-<div align="center">
+<img src="assets/stats.svg" width="100%" alt="Software engineering since 2024 · .NET and C# primary stack · Full stack · Master of Computer Science in progress"/>
 
-| Software Engineering | Primary Stack | Scope | Education |
-| :---: | :---: | :---: | :---: |
-| **Since 2024** | **.NET · C#** | **Backend · Frontend · Database** | **M.CS — In Progress** |
+<br/>
 
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:059669,100:A3B18A&height=3" width="100%" alt=""/>
-
-## Career Overview
+<a name="experience"></a>
+<img src="assets/section-experience.svg" width="100%" alt="Experience"/>
 
 #### Senior Application Developer (.NET Core MVC)
-**The Audit Board of Indonesia (BPK RI)** · Nov 2026 – Present · Contract · Hybrid
+<sub>Nov 2026 – Present · Contract · Hybrid</sub>
 
 - Maintain, troubleshoot, and enhance enterprise web applications, including bug fixes and issue resolution
 - Build backend services with C#, .NET Core, ASP.NET MVC, and Web API
@@ -46,7 +35,7 @@ Before moving into software engineering, I spent nearly five years in Islamic ba
 - Manage Microsoft SQL Server operations, following clean coding practices and version-control workflows
 
 #### IT Full Stack Engineer
-**PT Kalventis Sinergi Farma** · Aug 2024 – Nov 2026 · Contract · On-site
+<sub>Aug 2024 – Nov 2026 · Contract · On-site</sub>
 
 - Developed enterprise web applications with .NET MVC, C#, Razor, and SQL Server
 - Designed and optimized databases; contributed to Sales Data Warehouse initiatives
@@ -54,15 +43,15 @@ Before moving into software engineering, I spent nearly five years in Islamic ba
 - Performed business analysis and application enhancements, improving maintainability through Clean Architecture
 
 #### Software Engineer
-**Data Prime Sdn. Bhd. (Malaysia)** · Sep 2025 – Oct 2026 · Part-time · Remote
+<sub>Sep 2025 – Oct 2026 · Part-time · Remote</sub>
 
 - Full-stack development with .NET MVC, C#, Razor, Blazor, React, Next.js, and Node.js
 - Python web scraping and automation
 - GIS and spatial-data applications using PostgreSQL, GeoJSON, and map-based workflows
-- Collaborated with an international engineering team
+- Collaborated with an international engineering team (remote)
 
 #### Application Support Engineer
-**PT NawaData Solution** · Jan 2024 – Aug 2024 · Contract · Hybrid
+<sub>Jan 2024 – Aug 2024 · Contract · Hybrid</sub>
 
 - SQL-based troubleshooting, root cause analysis, and enterprise reporting system support
 - Data accuracy checks and corrective maintenance
@@ -71,31 +60,18 @@ Before moving into software engineering, I spent nearly five years in Islamic ba
 <summary><b>Banking background (2019 – 2023)</b></summary>
 <br/>
 
-**Consumer Business Staff** — PT Bank Syariah Indonesia Tbk. · Feb 2021 – Nov 2023 · Full-time
+**Consumer Business Staff** · Feb 2021 – Nov 2023 · Full-time
 Consumer financing processes, portfolio monitoring, financial and operational workflows, and business performance monitoring.
 
-**Assistant Development Program** — PT Bank BNI Syariah · Feb 2019 – Feb 2021 · Full-time
+**Assistant Development Program** · Feb 2019 – Feb 2021 · Full-time
 Leadership development program focused on leadership capabilities, technical skills, and strategic thinking.
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:059669,100:A3B18A&height=3" width="100%" alt=""/>
+<br/>
 
-## Technical Expertise
-
-<p>
-<img src="https://img.shields.io/badge/C%23-064E3B?style=flat-square&logo=csharp&logoColor=white" alt="C#"/>
-<img src="https://img.shields.io/badge/.NET-064E3B?style=flat-square&logo=dotnet&logoColor=white" alt=".NET"/>
-<img src="https://img.shields.io/badge/ASP.NET%20Core-064E3B?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core"/>
-<img src="https://img.shields.io/badge/React-059669?style=flat-square&logo=react&logoColor=white" alt="React"/>
-<img src="https://img.shields.io/badge/Next.js-059669?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
-<img src="https://img.shields.io/badge/TypeScript-059669?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/SQL%20Server-52796F?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
-<img src="https://img.shields.io/badge/PostgreSQL-52796F?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/Python-84A98C?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/Azure-84A98C?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure"/>
-<img src="https://img.shields.io/badge/Docker-84A98C?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-</p>
+<a name="skills"></a>
+<img src="assets/section-skills.svg" width="100%" alt="Technical Skills"/>
 
 | Area | Technologies |
 | :--- | :--- |
@@ -106,9 +82,10 @@ Leadership development program focused on leadership capabilities, technical ski
 | **Cloud & DevOps** | Azure, Azure DevOps, OpenShift, Docker, GitLab, GitHub Actions, Vercel |
 | **Architecture** | Clean Architecture, Layered Architecture, SOLID, Dependency Injection, Repository Pattern, Service Layer |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:059669,100:A3B18A&height=3" width="100%" alt=""/>
+<br/>
 
-## Featured Projects
+<a name="projects"></a>
+<img src="assets/section-projects.svg" width="100%" alt="Projects"/>
 
 <table>
 <tr>
@@ -237,9 +214,10 @@ Several projects above are internal enterprise systems without public repositori
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:059669,100:A3B18A&height=3" width="100%" alt=""/>
+<br/>
 
-## GitHub Statistics
+<a name="activity"></a>
+<img src="assets/section-activity.svg" width="100%" alt="GitHub Activity"/>
 
 <div align="center">
 
@@ -252,9 +230,10 @@ Several projects above are internal enterprise systems without public repositori
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:059669,100:A3B18A&height=3" width="100%" alt=""/>
+<br/>
 
-## Education & Certifications
+<a name="education"></a>
+<img src="assets/section-education.svg" width="100%" alt="Education"/>
 
 | Degree | Institution | Status |
 | :--- | :--- | :--- |
@@ -276,31 +255,30 @@ Several projects above are internal enterprise systems without public repositori
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:059669,100:A3B18A&height=3" width="100%" alt=""/>
+<br/>
 
-## Current Engineering Focus
+<a name="focus"></a>
+<img src="assets/section-focus.svg" width="100%" alt="Current Focus"/>
 
 - **Enterprise .NET applications** — ASP.NET Core MVC, Web API, and SQL Server in a public-sector environment
 - **Maintainable architecture** — Clean Architecture, clear separation of responsibilities, and predictable error handling
 - **Data-driven applications** — reporting, data processing, and GIS / spatial-data workflows
 - **Graduate study** — computer science research in AI and data alongside full-time engineering work
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:059669,100:A3B18A&height=3" width="100%" alt=""/>
+<br/>
 
-## Contact
+<a name="contact"></a>
+<img src="assets/section-contact.svg" width="100%" alt="Contact"/>
 
 <div align="center">
 
 Open to conversations about full stack, backend, and .NET engineering, including remote and international collaboration.
 
-<br/>
+<a href="mailto:irsyadmuhammad339@gmail.com"><img src="assets/btn-contact.svg" height="56" alt="Get in touch"/></a>
+<a href="https://muhammadirsyad95.github.io/my-new-portfolio/"><img src="assets/btn-portfolio.svg" height="56" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/muhammad-irsyad-204821173"><img src="assets/btn-linkedin.svg" height="56" alt="LinkedIn"/></a>
+<a href="https://github.com/MuhammadIrsyad95"><img src="assets/btn-github.svg" height="56" alt="GitHub"/></a>
 
-<a href="https://muhammadirsyad95.github.io/my-new-portfolio/"><img src="https://img.shields.io/badge/View%20Portfolio-059669?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-<a href="https://linkedin.com/in/muhammad-irsyad-204821173"><img src="https://img.shields.io/badge/LinkedIn-064E3B?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:irsyadmuhammad339@gmail.com"><img src="https://img.shields.io/badge/irsyadmuhammad339%40gmail.com-52796F?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-
-<br/><br/>
-
-<sub>Muhammad Irsyad · Full Stack Engineer · South Jakarta, Indonesia</sub>
+<sub>Muhammad Irsyad · Full Stack Engineer · South Jakarta, Indonesia · irsyadmuhammad339@gmail.com</sub>
 
 </div>
