@@ -1,600 +1,306 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=140&section=header&text=MUHAMMAD%20IRSYAD&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=42" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:064E3B,55:059669,100:84A98C&height=110&section=header&text=Muhammad%20Irsyad&fontSize=34&fontColor=ffffff&fontAlignY=50" width="100%" alt="Muhammad Irsyad"/>
+
+### Full Stack Engineer at The Audit Board of Indonesia (BPK RI)
+
+**.NET / C# · ASP.NET Core · React · Next.js · SQL Server**
+
+<sub>South Jakarta, Jakarta, Indonesia</sub>
 
 <br/>
 
-# FULL-STACK SOFTWARE ENGINEER
+<a href="https://muhammadirsyad95.github.io/my-new-portfolio/"><img src="https://img.shields.io/badge/Portfolio-059669?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/muhammad-irsyad-204821173"><img src="https://img.shields.io/badge/LinkedIn-064E3B?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:irsyadmuhammad339@gmail.com"><img src="https://img.shields.io/badge/Email-52796F?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/MuhammadIrsyad95"><img src="https://img.shields.io/badge/GitHub-84A98C?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
 
-### `.NET` · `C#` · `ASP.NET Core` · `React` · `SQL` · `Data`
-
-Building reliable web applications, APIs, business systems, and data-driven platforms with a focus on **clean architecture, maintainability, performance, and real-world business requirements**.
+</div>
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=17&duration=2800&pause=700&color=58A6FF&center=true&vCenter=true&width=850&lines=Full-Stack+Software+Engineer;Backend+%7C+Frontend+%7C+Database;Building+Business+%26+Data-Driven+Applications;.NET+%7C+React+%7C+SQL+%7C+GIS;Open+to+Remote+%2F+International+Opportunities" />
+## About
 
-<br/><br/>
+I am a **Full Stack Engineer specializing in the .NET ecosystem**, currently building and maintaining enterprise web applications at **The Audit Board of Indonesia (BPK RI)**. I work across C# / ASP.NET backends, React and Next.js frontends, and SQL Server or PostgreSQL databases, with additional experience in data automation and GIS / spatial-data platforms.
 
-<a href="https://muhammadirsyad95.github.io/my-new-portfolio/" target="_blank">
-  <img src="https://img.shields.io/badge/🌐%20PORTFOLIO-111827?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-<a href="https://linkedin.com/in/muhammad-irsyad-204821173" target="_blank">
-  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:irsyadmuhammad339@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://github.com/MuhammadIrsyad95" target="_blank">
-  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/OPEN%20TO-REMOTE%20%2F%20INTERNATIONAL%20OPPORTUNITIES-238636?style=for-the-badge" />
-
-</div>
-
----
-
-# 01 · PROFILE
+Before moving into software engineering, I spent nearly five years in Islamic banking (2019–2023). That background helps me translate business processes, financial workflows, and operational requirements into maintainable software.
 
 <div align="center">
 
-|       3+ YEARS       |   .NET PRIMARY STACK   |           FULL STACK          | COMPUTER SCIENCE |
-| :------------------: | :--------------------: | :---------------------------: | :--------------: |
-| Software Engineering | C# · ASP.NET · Web API | Backend + Frontend + Database |  Master's Degree |
+| Software Engineering | Primary Stack | Scope | Education |
+| :---: | :---: | :---: | :---: |
+| **Since 2024** | **.NET · C#** | **Backend · Frontend · Database** | **M.CS — In Progress** |
 
 </div>
 
-I am a **Full-Stack Software Engineer** specializing in the **.NET ecosystem**, with professional experience building and maintaining business applications, APIs, data-intensive systems, and modern web interfaces.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:059669,100:A3B18A&height=3" width="100%" alt=""/>
 
-My engineering work spans:
+## Career Overview
 
-* Backend development with **C#, .NET, ASP.NET Core and Web API**
-* Frontend development with **React, Next.js and TypeScript**
-* Database development using **SQL Server and PostgreSQL**
-* Application architecture using **Clean Architecture, Layered Architecture and SOLID principles**
-* API integration and business workflow development
-* Data processing and data-driven applications
-* GIS and spatial-data applications
-* Cloud, CI/CD and application delivery workflows
+#### Senior Application Developer (.NET Core MVC)
+**The Audit Board of Indonesia (BPK RI)** · Nov 2026 – Present · Contract · Hybrid
 
-I also bring **more than five years of previous banking experience**, giving me a strong understanding of business processes, financial workflows, operational requirements, and data.
+- Maintain, troubleshoot, and enhance enterprise web applications, including bug fixes and issue resolution
+- Build backend services with C#, .NET Core, ASP.NET MVC, and Web API
+- Support frontend development with JavaScript, HTML, and CSS
+- Manage Microsoft SQL Server operations, following clean coding practices and version-control workflows
 
-> **I don't just build features — I build software around real business requirements.**
+#### IT Full Stack Engineer
+**PT Kalventis Sinergi Farma** · Aug 2024 – Nov 2026 · Contract · On-site
 
----
+- Developed enterprise web applications with .NET MVC, C#, Razor, and SQL Server
+- Designed and optimized databases; contributed to Sales Data Warehouse initiatives
+- Built the OnePointEvent and OnePointBooking platforms
+- Performed business analysis and application enhancements, improving maintainability through Clean Architecture
 
-# 02 · PROFESSIONAL EXPERIENCE
+#### Software Engineer
+**Data Prime Sdn. Bhd. (Malaysia)** · Sep 2025 – Oct 2026 · Part-time · Remote
 
-## Software Engineer
+- Full-stack development with .NET MVC, C#, Razor, Blazor, React, Next.js, and Node.js
+- Python web scraping and automation
+- GIS and spatial-data applications using PostgreSQL, GeoJSON, and map-based workflows
+- Collaborated with an international engineering team
 
-### Data Prime Sdn. Bhd. · Malaysia
+#### Application Support Engineer
+**PT NawaData Solution** · Jan 2024 – Aug 2024 · Contract · Hybrid
 
-**SEP 2025 — PRESENT · REMOTE**
+- SQL-based troubleshooting, root cause analysis, and enterprise reporting system support
+- Data accuracy checks and corrective maintenance
 
-Contributing remotely to data-intensive software and GIS-based platforms involving modern frontend, backend, database, and spatial-data technologies.
+<details>
+<summary><b>Banking background (2019 – 2023)</b></summary>
+<br/>
 
-**Engineering Environment**
+**Consumer Business Staff** — PT Bank Syariah Indonesia Tbk. · Feb 2021 – Nov 2023 · Full-time
+Consumer financing processes, portfolio monitoring, financial and operational workflows, and business performance monitoring.
 
-`C#` `.NET` `React` `Next.js` `TypeScript` `Python` `PostgreSQL` `SQL Server` `GIS` `GeoJSON` `Mapbox`
+**Assistant Development Program** — PT Bank BNI Syariah · Feb 2019 – Feb 2021 · Full-time
+Leadership development program focused on leadership capabilities, technical skills, and strategic thinking.
 
-**Key Areas**
+</details>
 
-* Full-stack feature development
-* REST API integration
-* GIS and spatial-data workflows
-* GeoJSON processing and visualization
-* React / Next.js application development
-* PostgreSQL data workflows
-* Unified GIS workspace architecture
-* Data visualization and map-based interfaces
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:059669,100:A3B18A&height=3" width="100%" alt=""/>
 
----
-
-## Full-Stack Engineer
-
-### PT Kalventis Sinergi Farma
-
-**AUG 2024 — PRESENT · INDONESIA**
-
-Developing and maintaining business applications using the .NET ecosystem, SQL Server, and modern web technologies.
-
-**Engineering Environment**
-
-`C#` `.NET Core` `ASP.NET MVC` `React` `SQL Server` `Entity Framework` `Clean Architecture`
-
-**Key Areas**
-
-* Business application development
-* Backend and API development
-* MVC application development
-* Database design and query optimization
-* Feature implementation
-* Application troubleshooting
-* Clean Architecture and modular design
-* Integration between application components
-* Development and deployment workflows
-
----
-
-## Application Support Engineer
-
-### PT NawaData Solution
-
-**JAN 2024 — AUG 2024 · INDONESIA**
-
-Supported business-critical applications and database systems while performing troubleshooting and root-cause analysis.
-
-**Key Areas**
-
-`SQL` `Application Support` `Troubleshooting` `Root Cause Analysis` `Business Applications`
-
----
-
-## Consumer Business Staff
-
-### PT Bank Syariah Indonesia
-
-**FEB 2019 — NOV 2023 · INDONESIA**
-
-Worked in consumer banking operations with responsibilities involving financing processes, portfolio monitoring, business targets, and customer-related workflows.
-
-**Business Domain**
-
-`Banking` `Financial Services` `Business Process` `Data Analysis` `Portfolio Management`
-
-This experience provides an additional perspective when translating **business requirements into software solutions**.
-
----
-
-# 03 · ENGINEERING CAPABILITIES
-
-<div align="center">
-
-| BACKEND ENGINEERING | FULL-STACK DEVELOPMENT  |
-| :------------------ | :---------------------- |
-| C# / .NET           | React / Next.js         |
-| ASP.NET Core        | TypeScript / JavaScript |
-| REST API            | Responsive Web          |
-| Entity Framework    | Frontend Architecture   |
-| Business Logic      | API Integration         |
-
-| DATA & DATABASE    | ARCHITECTURE               |
-| :----------------- | :------------------------- |
-| SQL Server         | Clean Architecture         |
-| PostgreSQL         | Layered Architecture       |
-| Redis              | SOLID                      |
-| Data Processing    | Dependency Injection       |
-| GIS / Spatial Data | Repository / Service Layer |
-
-| CLOUD & DEVOPS | ENGINEERING PRACTICES |
-| :------------- | :-------------------- |
-| Azure          | Git                   |
-| Azure DevOps   | Azure Repos           |
-| OpenShift      | GitLab                |
-| Docker         | CI/CD                 |
-| Vercel         | Scrum / Agile         |
-
-</div>
-
----
-
-# 04 · TECHNOLOGY STACK
-
-## BACKEND
+## Technical Expertise
 
 <p>
-<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white"/>
-<img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
-<img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
-<img src="https://img.shields.io/badge/ASP.NET%20MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
-<img src="https://img.shields.io/badge/Web%20API-02569B?style=for-the-badge&logo=dotnet&logoColor=white"/>
-<img src="https://img.shields.io/badge/Entity%20Framework-68217A?style=for-the-badge&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%23-064E3B?style=flat-square&logo=csharp&logoColor=white" alt="C#"/>
+<img src="https://img.shields.io/badge/.NET-064E3B?style=flat-square&logo=dotnet&logoColor=white" alt=".NET"/>
+<img src="https://img.shields.io/badge/ASP.NET%20Core-064E3B?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core"/>
+<img src="https://img.shields.io/badge/React-059669?style=flat-square&logo=react&logoColor=white" alt="React"/>
+<img src="https://img.shields.io/badge/Next.js-059669?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+<img src="https://img.shields.io/badge/TypeScript-059669?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/SQL%20Server-52796F?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
+<img src="https://img.shields.io/badge/PostgreSQL-52796F?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/Python-84A98C?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Azure-84A98C?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure"/>
+<img src="https://img.shields.io/badge/Docker-84A98C?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
 </p>
 
-## FRONTEND
-
-<p>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-<img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white"/>
-</p>
-
-## DATABASE & DATA
-
-<p>
-<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/GeoJSON-43853D?style=for-the-badge&logo=json&logoColor=white"/>
-</p>
-
-## CLOUD · DEVOPS · DELIVERY
-
-<p>
-<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenShift-EE0000?style=for-the-badge&logo=redhatopenshift&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-</p>
-
-## ARCHITECTURE & ENGINEERING
-
-<p>
-<img src="https://img.shields.io/badge/Clean%20Architecture-111827?style=flat-square"/>
-<img src="https://img.shields.io/badge/Layered%20Architecture-111827?style=flat-square"/>
-<img src="https://img.shields.io/badge/SOLID-111827?style=flat-square"/>
-<img src="https://img.shields.io/badge/Dependency%20Injection-111827?style=flat-square"/>
-<img src="https://img.shields.io/badge/Repository%20Pattern-111827?style=flat-square"/>
-<img src="https://img.shields.io/badge/Service%20Layer-111827?style=flat-square"/>
-<img src="https://img.shields.io/badge/REST%20API-111827?style=flat-square"/>
-<img src="https://img.shields.io/badge/CI%2FCD-111827?style=flat-square"/>
-</p>
-
----
-
-# 05 · SELECTED PROJECTS
-
-## 01 · InfoHub Platform
-
-### Enterprise Information & GIS Platform
-
-A data-driven platform involving API integration, spatial datasets, map visualization, and unified GIS workspace development.
-
-**Technology**
-
-`React` `Next.js` `TypeScript` `.NET` `PostgreSQL` `Mapbox` `GeoJSON`
-
-**Engineering Work**
-
-* Developed GIS workspace interfaces
-* Integrated frontend applications with backend APIs
-* Worked with spatial datasets and GeoJSON
-* Implemented interactive map layers and filters
-* Built data visualization workflows
-* Worked with PostgreSQL-backed data
-* Contributed to unified GIS workspace architecture
-
----
-
-## 02 · XMC Admin
-
-### Agent & Business Operations Platform
-
-Business administration platform covering agent management, commission calculation, incentive processing, and operational workflows.
-
-**Technology**
-
-`.NET` `C#` `PostgreSQL` `REST API`
-
-**Engineering Focus**
-
-* Business workflow implementation
-* Backend service development
-* Database operations
-* API integration
-* Operational data processing
-
----
-
-## 03 · Sales Data Warehouse
-
-### Sales Data & Reporting Platform
-
-Business application supporting distributor sales targets, master-data correction, and reporting workflows.
-
-**Technology**
-
-`.NET MVC` `C#` `SQL Server`
-
-**Engineering Work**
-
-* Developed sales target functionality
-* Implemented master-data correction workflows
-* Built reporting modules
-* Optimized SQL queries
-* Worked with data-intensive business processes
-
-[View Repository](https://github.com/MuhammadIrsyad95/sales-data-warehouse)
-
----
-
-## 04 · OnePointEvent
-
-### Event Management Platform
-
-Internal event management application supporting attendance, registration, Zoom integration, and reporting.
-
-**Technology**
-
-`.NET MVC` `C#` `jQuery` `SQL Server`
-
-**Engineering Work**
-
-* Attendance management
-* QR-based registration
-* Zoom integration
-* Event reporting
-* Business workflow development
-
----
-
-## 05 · OnePointBooking
-
-### Room Booking Platform
-
-Web-based room booking system designed around user access, room scheduling, and room management.
-
-**Technology**
-
-`ASP.NET Core` `C#` `SQL Server` `Clean Architecture`
-
-**Engineering Work**
-
-* Implemented role-based access
-* Designed service-layer components
-* Applied Clean Architecture principles
-* Developed room scheduling workflows
-* Integrated application and database layers
-
-[View Repository](https://github.com/MuhammadIrsyad95/one-point-booking)
-
----
-
-## 06 · Zoom License Management
-
-### License Allocation & Usage Platform
-
-Internal application for managing Zoom licenses, allocation, and usage analytics.
-
-**Technology**
-
-`.NET` `REST API` `SQL` `Zoom API`
-
-**Engineering Work**
-
-* Integrated external APIs
-* Implemented license allocation
-* Added usage tracking
-* Improved operational visibility
-
-[View Repository](https://github.com/MuhammadIrsyad95/zoom-connect)
-
----
-
-## 07 · Sport Festival Platform
-
-### Competition & Live Score Platform
-
-Web platform for managing sports competitions, live scores, standings, and leaderboards.
-
-**Technology**
-
-`Next.js` `TypeScript` `Supabase` `Vercel` `GitHub Actions`
-
-**Engineering Work**
-
-* Next.js App Router
-* Live score functionality
-* Leaderboard system
-* Responsive UI
-* CI/CD deployment
-
-[View Repository](https://github.com/MuhammadIrsyad95/sport-festival)
-
----
-
-# 06 · ENGINEERING PRINCIPLES
+| Area | Technologies |
+| :--- | :--- |
+| **Backend** | C#, .NET, ASP.NET Core, ASP.NET MVC, Web API, Entity Framework |
+| **Frontend** | React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Razor, Blazor |
+| **Database** | Microsoft SQL Server, PostgreSQL, Redis |
+| **Data & Automation** | Python, Web Scraping, GeoJSON, GIS, Spatial Data |
+| **Cloud & DevOps** | Azure, Azure DevOps, OpenShift, Docker, GitLab, GitHub Actions, Vercel |
+| **Architecture** | Clean Architecture, Layered Architecture, SOLID, Dependency Injection, Repository Pattern, Service Layer |
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:059669,100:A3B18A&height=3" width="100%" alt=""/>
+
+## Featured Projects
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### Maintainability
+### InfoHub Platform
+<sub>ENTERPRISE INFORMATION & GIS PLATFORM</sub>
 
-I prefer clear architecture, separation of responsibilities, reusable components, and code that can evolve without unnecessary complexity.
+Data-driven platform combining API integration, spatial datasets, map visualization, and a unified GIS workspace.
+
+- Developed GIS workspace interfaces with interactive map layers and filters
+- Integrated frontend applications with backend APIs
+- Worked with GeoJSON, spatial datasets, and PostgreSQL-backed data
+
+`React` `Next.js` `TypeScript` `.NET` `PostgreSQL` `Mapbox` `GeoJSON`
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### Performance
+### XMC Admin
+<sub>AGENT & BUSINESS OPERATIONS PLATFORM</sub>
 
-I pay attention to database queries, API behavior, data processing, and application performance when working with data-intensive systems.
+Administration platform for agent management, commission calculation, incentive processing, and operational workflows.
+
+- Implemented business workflows and backend services
+- Handled database operations and operational data processing
+- Integrated REST APIs
+
+`.NET` `C#` `PostgreSQL` `REST API`
 
 </td>
 </tr>
-
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### Reliability
+### Sales Data Warehouse
+<sub>SALES DATA & REPORTING PLATFORM</sub>
 
-Production software should have predictable behavior, proper validation, error handling, and clear operational workflows.
+Business application for distributor sales targets, master-data correction, and reporting.
+
+- Developed sales target functionality and reporting modules
+- Implemented master-data correction workflows
+- Optimized SQL queries for data-intensive processes
+
+`.NET MVC` `C#` `SQL Server`
+
+[View repository →](https://github.com/MuhammadIrsyad95/sales-data-warehouse)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### Business Alignment
+### OnePointEvent
+<sub>EVENT MANAGEMENT PLATFORM</sub>
 
-Technical decisions should solve actual business problems rather than simply introducing technology for its own sake.
+Internal event management application covering registration, attendance, Zoom integration, and reporting.
+
+- Built attendance management and QR-based registration
+- Integrated Zoom for event sessions
+- Developed event reporting and business workflows
+
+`.NET MVC` `C#` `jQuery` `SQL Server`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### OnePointBooking
+<sub>ROOM BOOKING PLATFORM</sub>
+
+Web-based room booking system built around user access, scheduling, and room management.
+
+- Implemented role-based access and room scheduling workflows
+- Designed service-layer components following Clean Architecture
+- Integrated application and database layers
+
+`ASP.NET Core` `C#` `SQL Server` `Clean Architecture`
+
+[View repository →](https://github.com/MuhammadIrsyad95/one-point-booking)
+
+</td>
+<td width="50%" valign="top">
+
+### Zoom License Management
+<sub>LICENSE ALLOCATION & USAGE PLATFORM</sub>
+
+Internal application for managing Zoom license allocation and usage.
+
+- Integrated the Zoom API and other external APIs
+- Implemented license allocation logic
+- Added usage tracking for operational visibility
+
+`.NET` `REST API` `SQL` `Zoom API`
+
+[View repository →](https://github.com/MuhammadIrsyad95/zoom-connect)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Sport Festival Platform
+<sub>COMPETITION & LIVE SCORE PLATFORM</sub>
+
+Web platform for managing sports competitions, live scores, standings, and leaderboards.
+
+- Built with the Next.js App Router and a responsive UI
+- Implemented live score and leaderboard features
+- Set up CI/CD deployment with GitHub Actions and Vercel
+
+`Next.js` `TypeScript` `Supabase` `Vercel` `GitHub Actions`
+
+[View repository →](https://github.com/MuhammadIrsyad95/sport-festival)
+
+</td>
+<td width="50%" valign="top">
+
+### More Work
+<sub>PORTFOLIO</sub>
+
+Several projects above are internal enterprise systems without public repositories. More detail on each is available in my portfolio.
+
+[Visit portfolio →](https://muhammadirsyad95.github.io/my-new-portfolio/)
 
 </td>
 </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:059669,100:A3B18A&height=3" width="100%" alt=""/>
 
-# 07 · GITHUB ACTIVITY
+## GitHub Statistics
 
 <div align="center">
 
-<img
-src="https://github-readme-stats.vercel.app/api?username=MuhammadIrsyad95&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=tokyonight"
-height="180"
-/>
+<img src="https://github-readme-stats.vercel.app/api?username=MuhammadIrsyad95&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=ffffff00&title_color=059669&icon_color=10B981&text_color=6B7280&ring_color=059669" height="165" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadIrsyad95&layout=compact&langs_count=8&hide_border=true&bg_color=ffffff00&title_color=059669&text_color=6B7280" height="165" alt="Top languages"/>
 
-<img
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadIrsyad95&layout=compact&langs_count=8&hide_border=true&theme=tokyonight"
-height="180"
-/>
+<img src="https://streak-stats.demolab.com?user=MuhammadIrsyad95&hide_border=true&background=FFFFFF00&ring=059669&fire=10B981&currStreakNum=059669&sideNums=52796F&currStreakLabel=059669&sideLabels=6B7280&dates=9CA3AF&stroke=D1D5DB" width="62%" alt="GitHub streak"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadIrsyad95&bg_color=ffffff00&color=6B7280&title_color=059669&line=10B981&point=059669&area=true&area_color=A7F3D0&hide_border=true" width="95%" alt="Contribution graph"/>
 
 </div>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:059669,100:A3B18A&height=3" width="100%" alt=""/>
+
+## Education & Certifications
+
+| Degree | Institution | Status |
+| :--- | :--- | :--- |
+| **Master of Computer Science** | Universitas Esa Unggul | In progress — software engineering, AI, and data |
+| **Bachelor of Soil Science** | Universitas Andalas, Padang | Completed |
+
+<details>
+<summary><b>Certifications & Training</b></summary>
 <br/>
+
+| Program | Provider | Date |
+| :--- | :--- | :--- |
+| .NET Core Microservices (.NET 8 MVC) | Udemy | Jan 2025 |
+| Clean Architecture in .NET Core MVC (.NET 8) | Udemy | Oct 2024 |
+| Full Stack Engineer Bootcamp | Coding.id | Sep – Nov 2023 |
+| Intensive React JS Bootcamp | Edspert.id | Apr 2023 |
+| Learning React JS | Udemy | Mar 2023 |
+| Mastering Front End Web Fundamentals | Coding Studio | Jan 2023 |
+
+</details>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:059669,100:A3B18A&height=3" width="100%" alt=""/>
+
+## Current Engineering Focus
+
+- **Enterprise .NET applications** — ASP.NET Core MVC, Web API, and SQL Server in a public-sector environment
+- **Maintainable architecture** — Clean Architecture, clear separation of responsibilities, and predictable error handling
+- **Data-driven applications** — reporting, data processing, and GIS / spatial-data workflows
+- **Graduate study** — computer science research in AI and data alongside full-time engineering work
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:059669,100:A3B18A&height=3" width="100%" alt=""/>
+
+## Contact
 
 <div align="center">
 
-<img
-src="https://streak-stats.demolab.com?user=MuhammadIrsyad95&theme=tokyonight&hide_border=true"
-width="70%"
-/>
-
-</div>
+Open to conversations about full stack, backend, and .NET engineering, including remote and international collaboration.
 
 <br/>
 
-### Contribution Graph
-
-<div align="center">
-
-<img
-src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadIrsyad95&theme=tokyo-night&hide_border=true&area=true"
-width="95%"
-/>
-
-</div>
-
-<br/>
-
-### GitHub Achievements
-
-<div align="center">
-
-<img
-src="https://github-profile-trophy.vercel.app/?username=MuhammadIrsyad95&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1"
-width="95%"
-/>
-
-</div>
-
----
-
-# 08 · CURRENTLY
-
-<div align="center">
-
-### CURRENT FOCUS
-
-`FULL-STACK ENGINEERING`
-`SYSTEM ARCHITECTURE`
-`DATA APPLICATIONS`
-`GIS PLATFORM`
-`AI & DATA ENGINEERING`
-
-<br/>
-
-### CURRENT STACK
-
-`.NET` · `C#` · `React` · `Next.js` · `SQL Server` · `PostgreSQL` · `Python` · `Azure` · `OpenShift`
-
-<br/>
-
-### CAREER DIRECTION
-
-**Remote Engineering · International Teams · Malaysia · Global Opportunities**
-
-</div>
-
----
-
-# 09 · EDUCATION
-
-## Master of Computer Science
-
-**Universitas Esa Unggul**
-
-2026
-
-Focus areas include software engineering, artificial intelligence, data, and computer science research.
-
----
-
-## Bachelor of Soil Science
-
-**Universitas Andalas**
-
-Padang, Indonesia
-
----
-
-### Certifications & Training
-
-| Program                              | Provider           | Date         |
-| ------------------------------------ | ------------------ | ------------ |
-| .NET Core Microservices              | Udemy · .NET 8 MVC | Jan 2025     |
-| Clean Architecture in .NET Core MVC  | Udemy · .NET 8     | Oct 2024     |
-| Full Stack Engineer Bootcamp         | Coding.id          | Sep–Nov 2023 |
-| Intensive React JS Bootcamp          | Edspert.id         | Apr 2023     |
-| Learning React JS                    | Udemy              | Mar 2023     |
-| Mastering Front End Web Fundamentals | Coding Studio      | Jan 2023     |
-
----
-
-# 10 · OPEN TO OPPORTUNITIES
-
-<div align="center">
-
-### OPEN TO REMOTE / INTERNATIONAL OPPORTUNITIES
-
-I'm interested in opportunities involving:
-
-`Full-Stack Engineering`
-`Backend Engineering`
-`.NET Development`
-`Software Engineering`
-`Data-Driven Applications`
-`SaaS Platforms`
-`GIS / Geospatial Applications`
-
-<br/>
-
-**Remote · Malaysia · International Teams**
-
-</div>
-
----
-
-# 11 · LET'S BUILD SOMETHING USEFUL
-
-<div align="center">
-
-<a href="https://muhammadirsyad95.github.io/my-new-portfolio/">
-<img src="https://img.shields.io/badge/VIEW%20PORTFOLIO-111827?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/muhammad-irsyad-204821173">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:irsyadmuhammad339@gmail.com">
-<img src="https://img.shields.io/badge/CONTACT%20ME-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<a href="https://muhammadirsyad95.github.io/my-new-portfolio/"><img src="https://img.shields.io/badge/View%20Portfolio-059669?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/muhammad-irsyad-204821173"><img src="https://img.shields.io/badge/LinkedIn-064E3B?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:irsyadmuhammad339@gmail.com"><img src="https://img.shields.io/badge/irsyadmuhammad339%40gmail.com-52796F?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 
 <br/><br/>
 
-<b>Full-Stack Software Engineer · .NET Focused · Data Driven</b>
-
-<br/>
-
-<sub>© 2026 Muhammad Irsyad · IRSYAD.OS</sub>
+<sub>Muhammad Irsyad · Full Stack Engineer · South Jakarta, Indonesia</sub>
 
 </div>
